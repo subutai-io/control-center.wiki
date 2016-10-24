@@ -3,3 +3,5 @@ Tray is a cross platform C/C++ UI application that is NOT short living. Meaning 
 The tray should break out functionality that is not specific to it into libraries exposed as a simple CLI programs. The tray should stay a simple C/C++ UI wrapper that calls other CLI programs to do it’s bidding. These programs execute and return and if they have issues like memory leaks those problems go away instead of sticking around and collecting in the Tray Application’s memory space. In a way the Tray already calls external processes to do what it needs like invoking p2p in client mode. Breaking up and modularizing the functionality  starts our work on a client library that interacts with environments, peers, and the Hub. The smaller CLI library wrapper executables can also be written in a different easier to maintain language than C/C++. These smaller client programs can be used by scripts, and by applications to integrate with the overall platform.
 
 That's our target. Right now we have 50% of these functions included into our tray application. 
+
+You can see current code base documentation on our [page](http://subutai-io.github.io/tray/)
