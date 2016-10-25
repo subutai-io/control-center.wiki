@@ -23,3 +23,20 @@ If something goes wrong you will see special messages like these (it's not compl
 
 ![login4](https://cloud.githubusercontent.com/assets/10253241/19672171/056f49c4-9a96-11e6-89f0-bdb9f2f1cee8.png)
 
+After successful log in you should see application's tray icon. 
+![tray0](https://cloud.githubusercontent.com/assets/10253241/19672677/8fa9839e-9a9a-11e6-8314-5448c51cc9b4.png)
+
+### Main menu
+
+In main menu you can see your current balance, generate and upload SSH keys for your environments, launch HUB page and SubutaiSocial console, see your environments and container, manage your virtual machines and update system components (on "About" page). 
+
+![tray1](https://cloud.githubusercontent.com/assets/10253241/19672562/8b613968-9a99-11e6-89fc-c33bd3d7aa84.png)
+![tray2](https://cloud.githubusercontent.com/assets/10253241/19672561/8b60d414-9a99-11e6-9ee5-0236f6021d40.png)
+![tray3](https://cloud.githubusercontent.com/assets/10253241/19672563/8b6168ca-9a99-11e6-8a9d-eab28cd9d40a.png)
+![tray4](https://cloud.githubusercontent.com/assets/10253241/19672564/8b61d238-9a99-11e6-8025-7e432faf1c80.png)
+
+### Generate SSH key
+
+This dialog allows you to create new (or see your current) SSH key. Also you can add current key to your environments and copy public part of key to clipboard. 
+
+![image](https://cloud.githubusercontent.com/assets/10253241/19672553/7f562688-9a99-11e6-9877-281be75a831e.png)
