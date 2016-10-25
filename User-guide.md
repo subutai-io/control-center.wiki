@@ -30,16 +30,16 @@ After successful log in you should see application's tray icon.
 
 In main menu you can see your current balance, generate and upload SSH keys for your environments, launch HUB page and SubutaiSocial console, see your environments and container, manage your virtual machines and update system components (on "About" page). 
 
-Main menu :
+Main menu :   
 ![tray1](https://cloud.githubusercontent.com/assets/10253241/19672562/8b613968-9a99-11e6-89fc-c33bd3d7aa84.png)
 
-Launch sub menu :
+Launch sub menu :   
 ![tray2](https://cloud.githubusercontent.com/assets/10253241/19672561/8b60d414-9a99-11e6-9ee5-0236f6021d40.png)
 
-Environments sub menu :
+Environments sub menu :   
 ![tray3](https://cloud.githubusercontent.com/assets/10253241/19672563/8b6168ca-9a99-11e6-8a9d-eab28cd9d40a.png)
 
-VM management sub menu : 
+VM management sub menu :    
 ![tray4](https://cloud.githubusercontent.com/assets/10253241/19672564/8b61d238-9a99-11e6-8025-7e432faf1c80.png)
 
 ### Generate SSH key
