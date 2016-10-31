@@ -2,6 +2,13 @@
 
 Download installer from [this page](https://subutai.io/installation.html) and install subutai system on your computer. After this you will be able to launch Subutai tray application. 
 
+### Linux installation
+Linux installation could be little bit complicated for not experienced linux user. Next steps describe this process for ubuntu : 
+1. Download deb packages from [this page](https://subutai.io/installation.html). There is menu item in linux section.
+1. Launch `sudo dpkg -i p2p.deb` .
+1. Launch `sudo dpkg -i tray.deb` . 
+1. After installation complete you will be able to launch tray application by this command : `subutai-tray`
+
 ### Authorization
 
 Each time (except conditions described below) tray application starts with login window. 
