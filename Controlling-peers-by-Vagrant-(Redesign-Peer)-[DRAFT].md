@@ -10,13 +10,13 @@ The following functionalities will be added to SubutaiTray after redesign:
 
 #### Design of Tray Menu
 
-1. Subutai Hub
-2. Balance: 107.2
+1. Subutai Hub (Old: Launch->Hub website)
+2. Balance: 107.2 
 3. `Separator` 
 4. Peers
    * `For Each Peer`
    * Peer Name 
-   * Management
+   * Management (Old: Launch->Subutai Console)
    * Resource Host \#1 (Old: Settings->RH)
    * Resource Host \#2
    * ....
@@ -27,11 +27,10 @@ The following functionalities will be added to SubutaiTray after redesign:
    * Container 
 6. `Separator`
 7. Settings
-   * SSH keys
+   * SSH keys (Old: SSH-keys management)
    * Vagrant Settings (maybe)
-   * Common
+   * Common 
    * Commands 
-
 8. Logout    
 9. Notification history
 10. Updates 
