@@ -1,0 +1,39 @@
+## New SubutaiTray
+
+`The main purpose of redesigning SubutaiTray is to make Launcher and Tray as one application by embedding core functions of Launcher to Tray.`
+
+The following functionalities will be added to SubutaiTray after redesign:
+1. Handling Virtual Machine operations by sitting on top of the Vagrant
+2. Access for managing multiple Peers
+3. Delete/Create new Peers
+4. Delete/Create new Resource Hosts
+
+### Design of Tray Menu
+
+1. Subutai Hub
+2. Balance: 107.2
+3. `Separator` 
+4. Peers
+   * `For Each Peer`
+   * Peer Name 
+   * Management
+   * Resource Host \#1
+   * Resource Host \#2
+   * ....
+   * Resource Host \#n
+5. Environments
+   * `For Each Environment` 
+   * Environment Name
+   * Container 
+6. `Separator`
+7. Settings
+   * SSH keys
+   * Vagrant Settings (maybe)
+   * Old Setting ()
+8. Logout    
+9. Notification history
+10. About 
+11. Quit
+
+                    
+ 
