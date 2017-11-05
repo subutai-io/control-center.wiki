@@ -1,8 +1,5 @@
-## New SubutaiTray
-
 `The main purpose of redesigning SubutaiTray is to make Launcher and Tray as one application by embedding core functions of Launcher to Tray.`
-
-The following functionalities will be added to SubutaiTray after redesign:
+#### New Functionalities
 1. Handling Virtual Machine operations by sitting on top of the Vagrant
 2. Access for managing multiple Peers
 3. Delete/Create new Peers
@@ -25,7 +22,7 @@ The following functionalities will be added to SubutaiTray after redesign:
      * Delete Peer
 5. Environments
    * Create New Environment (maybe? link to Hub/Create Environment)
-   * `For Each Environment` 
+   * `New Dialog For Each Environment` 
      * Environment Name
      * Container \#1 
      * Container \#2
@@ -47,3 +44,5 @@ The following functionalities will be added to SubutaiTray after redesign:
 
                     
  
+#### Vagrant Functions
+For each Peer and Resource Host, we need to create a new folder, where we  `vagrant init subutai/stretch` to get the `bridged` version of ubuntu.  
