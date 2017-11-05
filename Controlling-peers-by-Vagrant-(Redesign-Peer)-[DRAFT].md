@@ -8,7 +8,7 @@ The following functionalities will be added to SubutaiTray after redesign:
 3. Delete/Create new Peers
 4. Delete/Create new Resource Hosts
 
-### Design of Tray Menu
+#### Design of Tray Menu
 
 1. Subutai Hub
 2. Balance: 107.2
@@ -17,7 +17,7 @@ The following functionalities will be added to SubutaiTray after redesign:
    * `For Each Peer`
    * Peer Name 
    * Management
-   * Resource Host \#1
+   * Resource Host \#1 (Old: Settings->RH)
    * Resource Host \#2
    * ....
    * Resource Host \#n
@@ -29,10 +29,14 @@ The following functionalities will be added to SubutaiTray after redesign:
 7. Settings
    * SSH keys
    * Vagrant Settings (maybe)
-   * Old Setting ()
+   * Common
+   * Commands 
+
 8. Logout    
 9. Notification history
-10. About 
+10. Updates 
+    * Updating frequencies (Old: Settings->Updating)
+    * Updates (Old: About)
 11. Quit
 
                     
