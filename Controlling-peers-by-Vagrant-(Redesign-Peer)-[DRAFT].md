@@ -14,17 +14,24 @@ The following functionalities will be added to SubutaiTray after redesign:
 2. Balance: 107.2 
 3. `Separator` 
 4. Peers
-   * `For Each Peer`
-   * Peer Name 
-   * Management (Old: Launch->Subutai Console)
-   * Resource Host \#1 (Old: Settings->RH)
-   * Resource Host \#2
-   * ....
-   * Resource Host \#n
+   * Create New Peer 
+   * `New Dialog For Each Peer`
+     * Peer Name 
+     * Management (Old: Launch->Subutai Console)
+     * Resource Host \#1 (Old: Settings->RH)
+     * Resource Host \#2
+     * ....
+     * Resource Host \#n
+     * Delete Peer
 5. Environments
+   * Create New Environment (maybe? link to Hub/Create Environment)
    * `For Each Environment` 
-   * Environment Name
-   * Container 
+     * Environment Name
+     * Container \#1 
+     * Container \#2
+     * ... 
+     * Container \#n 
+     * Delete Environment (maybe?) 
 6. `Separator`
 7. Settings
    * SSH keys (Old: SSH-keys management)
