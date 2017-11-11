@@ -44,5 +44,13 @@
 
                     
  
-#### Vagrant Functions
-For each Peer and Resource Host, we need to create a new folder, where we  `vagrant init subutai/stretch` to get the `bridged` version of ubuntu.  
+#### Vagrant
+We think that `Vagrant` would fit our needs because it can handle complicated commands to manage multiple VMs. And since in new SubutaiTray user should be able to create more than one Peers and more than one Resource Hosts, Vagrant could be the best tool for this purposes.
+
+##### Plan using Vagrant
+For each Peer and Resource Host, we need to create a new folder, where we  `vagrant init subutai/stretch` to get the `bridged` version of ubuntu. Then `vagrant up` to up the virtual machine.
+
+Note \#1: while `vagrant up`ing, vagrant checks if there already exists and Image of subutai/stretch, if it doesn't exist then it starts to download, else it uses already existing one. So we need to install once for all Peers and Resource Hosts.
+Note \#2: Vagrant can complain that there is an already existing VM with the same name `subutai/stretch`. In this case we should rename by giving the new name for each Peer or RH in configuration file `.VagrantFile`.
+ 
+####
