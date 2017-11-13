@@ -14,7 +14,8 @@
    * Create New Peer 
      * `New Dialog to Create a Peer`
      * Specify Name, RAM usage for Peer
-   * `New Dialog For Each Peer`
+   * List of Peers
+     * `New Dialog For Each Peer`
      * Peer Name 
      * Management (Old: Launch->Subutai Console)
      * Stop/Start (Old: Virtual Machines-> Stop/Start)
@@ -25,7 +26,8 @@
      * Delete Peer
 5. Environments
    * Create New Environment (maybe? link to Hub/Create Environment)
-   * `New Dialog For Each Environment` 
+   * List of Environments
+     * `New Dialog For Each Environment` 
      * Environment Name
      * Container \#1 
      * Container \#2
