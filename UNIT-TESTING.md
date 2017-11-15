@@ -1,0 +1,15 @@
+## Installing LCOV
+* Need GCC compiler.
+  * Note: MinGW compiler will have some issues with Windows. So it is preferred to use Ubuntu or Mac.
+* Need to install lcov http://ltp.sourceforge.net/coverage/lcov.php
+* On your `test` .pro file add the following lines:
+  * `LIBS += -lgcov`
+  * `QMAKE_CXXFLAGS += --coverage`
+  * `QMAKE_LFLAGS += --coverage`
+* Build and Run `Test` Project, not `SubutaiTray` Project
+* Go to build directory of `Test Project` and write the following:
+  * lcov --no-external --directory . --directory ../tray/commons ../tray/libssh2 ../tray/hub ../tray/commons ../tray/vbox --capture --output-file app.info
+  * genhtml app.info
+* In this directory the `index.html` file will be created, go and look your coverage  
+
+
