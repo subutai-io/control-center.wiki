@@ -11,6 +11,7 @@
   * lcov --no-external --directory . --directory ../tray/commons ../tray/libssh2 ../tray/hub ../tray/commons ../tray/vbox --capture --output-file app.info
   * genhtml app.info
 * In this directory the `index.html` file will be created, go and look your coverage  
-* Add this to run arguments to automatically run and build with lcov `-txt > tlog &&  sudo chmod a+x /home/tilek/Desktop/tray/tests/AutoRunLcov.sh && /home/tilek/Desktop/tray/tests/AutoRunLcov.sh`
+* Add this to run arguments to automatically run and build with lcov `-txt > tlog &&  sudo chmod a+x /home/tilek/Desktop/tray/tests/AutoRunLcov.sh && /home/tilek/Desktop/tray/tests/AutoRunLcov.sh` 
+* Auto lcov running script - https://github.com/subutai-io/tray/blob/unittest/tests/AutoRunLcov.sh
 
 
