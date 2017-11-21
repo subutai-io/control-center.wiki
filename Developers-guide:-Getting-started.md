@@ -7,7 +7,7 @@ Download SubutaiTray source tree.
 1. Add QT/bin to PATH. QT/bin here is folder containing qmake.exe, moc.exe etc. Qt installer asks about this path at the beginning of installation. Example : `F:\Programs\QT\Tools\QtCreator\bin` `F:\Programs\QT\5.9.2\msvc2017_64\bin`
 1. Add `git` to PATH too. 
 1. Download OpenSSL libraries (libeay32.dll and ssleay32.dll are required) built with chosen compiler. 
-1. Launch command line (our build server uses VS2017 CLI (x64 native)), go to source directory and run `build_win.bat "path_to_(libeay32.dll and ssleay32.dll)"`.
+1. Launch command line (WARNING: our build server uses x64 Native Tools Command Promt for VS2017), go to source directory and run `build_win.bat "path_to_(libeay32.dll and ssleay32.dll)"`. 
 1. After successful build executable should be located in `src_dir\subutai_tray_bin`. 
 
 ### Mac OSX
