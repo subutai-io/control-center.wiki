@@ -4,7 +4,7 @@ Download SubutaiTray source tree.
 
 ### Windows
 1. Download and install QT SDK. [instruction](http://doc.qt.io/qt-5/windows-support.html). It's not recommended to use mingw because our build server uses qt with visual studio 2017 and related compiler. Also there is no need to rebuild libssh2, because we have built one (with all related lib, exp files) in our repo. If you want to use mingw or another compiler you have to rebuild [libssh2](https://www.libssh2.org) and move result `dll`, `lib` and `exp` files to SubutaiTray/libssh2/lib/win32 .     
-1. Add QT/bin to PATH. QT/bin here is folder containing qmake.exe, moc.exe etc. Qt installer asks about this path at the beginning of installation. Example : `C:\Qt5.9.2\5.9.2\msvc2017\bin`
+1. Add QT/bin to PATH. QT/bin here is folder containing qmake.exe, moc.exe etc. Qt installer asks about this path at the beginning of installation. Example : `F:\Programs\QT\Tools\QtCreator\bin` 
 1. Add `git` to PATH too. 
 1. Download OpenSSL libraries (libeay32.dll and ssleay32.dll are required) built with chosen compiler. 
 1. Launch command line (our build server uses VS2017 CLI (x64 native)), go to source directory and run `build_win.bat "path_to_(libeay32.dll and ssleay32.dll)"`.
