@@ -1,3 +1,6 @@
+## How to document tray 
+We use doxygen in tray. There is tray_doxyfile in root folder. So you can easily generate some documentation with `doxygen tray_doxyfile`. Documentation will be placed in docs/html . 
+
 ## Folders desctiption
 
 ### commons
