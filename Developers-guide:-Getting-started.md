@@ -22,4 +22,20 @@ Download SubutaiTray source tree.
 1. You need to create static version of qt libraries. [instruction](https://github.com/optdyn/devops/wiki/Subutai-Tray)
 1. Modify PATH like this : `export PATH=path_to_static_qt_bin:$PATH`
 1. Run `./build_linux.sh`
-1. After successful build executabble SubutaiTray should be located in `src_dir\subutai_tray_bin`.    
+1. After successful build executabble SubutaiTray should be located in `src_dir\subutai_tray_bin`. 
+
+## How to create packages 
+### Windows
+1. There is SubutaiTraySetup.sln (vs solution) [here](https://github.com/optdyn/devops/tree/tray_devops/tray) in win folder.
+1. If you don't want to use CLI - open this solution in VisualStudio. Download and install (if not installed) "Visual Studio Setup Project" plugin. Change everything you need there and just press "Rebuild" 
+1. `devenv SubutaiTraySetup.sln /Rebuild Release` from CLI does same. 
+1. Now these operations are in build-*.bat files [here](https://github.com/optdyn/devops/tree/tray_devops/tray/win)
+
+### Mac OSX
+1. Build tray with "build_mac.sh" (instructions are above)
+1. Create folder /Applications/Subutai and move result bundle (named SubutaiTray.app in subutai_tray_bin) to that folder. 
+1. Then use command `pkgbuild --component /Applications/Subutai/SubutaiTray.app --version $(cat version) --identifier com.subutai-io.SubutaiTray` subutai-tray-$branch.pkg` . Branch should be defined before this call or you can set it manually. 
+1. Done . Now you have subutai-tray.pkg file. You can provide it to users.
+
+### Linux   
+1. Everything does `pack_debian.sh` script . 
