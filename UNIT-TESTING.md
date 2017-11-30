@@ -14,4 +14,7 @@
 * Add this to run arguments to automatically run and build with lcov `-txt > tlog &&  sudo chmod a+x /home/tilek/Desktop/tray/tests/AutoRunLcov.sh && /home/tilek/Desktop/tray/tests/AutoRunLcov.sh` 
 * Auto lcov running script - https://github.com/subutai-io/tray/blob/unittest/tests/AutoRunLcov.sh
 
-
+### Running test
+Configure Build by adding CONFIG += tests
+but it could be done by adding new build system as explained in this tutorial:
+http://xilexio.org/?p=125
