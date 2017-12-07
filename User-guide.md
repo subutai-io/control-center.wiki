@@ -8,7 +8,7 @@ Linux installation could be little bit complicated for not experienced linux use
 1. Download deb packages from [this page](https://subutai.io/installation.html). There is menu item in linux section.
 2. Launch `sudo dpkg -i p2p.deb` .
 3. Launch `sudo dpkg -i tray.deb` . 
-4. After installation complete you will be able to launch tray application by this command : `subutai-tray`
+4. After installation complete you will be able to launch tray application by this command : `SubutaiTray`
 
 ### Authorization
 
