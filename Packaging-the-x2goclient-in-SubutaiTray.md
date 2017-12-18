@@ -17,10 +17,10 @@ We will embed following postinstall commands to .deb package of SubutaiTray
 From: https://wiki.x2go.org/doku.php/wiki:repositories:ubuntu
 
 ##### Debian
-`apt-key adv --recv-keys --keyserver keys.gnupg.net E1F958385BFE2B6E`
-`editor /etc/apt/sources.list.d/x2go.list`
-`apt-get install x2goclient`
-`aptitude install x2goclient`
+* `apt-key adv --recv-keys --keyserver keys.gnupg.net E1F958385BFE2B6E`
+* `editor /etc/apt/sources.list.d/x2go.list`
+* `apt-get install x2goclient`
+* `aptitude install x2goclient`
 
 From: https://wiki.x2go.org/doku.php/wiki:repositories:debian
 
