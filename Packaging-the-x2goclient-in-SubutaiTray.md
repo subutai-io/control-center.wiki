@@ -1,7 +1,8 @@
 We need to deliver x2goclient for users in most efficient way. So we are planning to use follow instructions to package x2goclient for three different OSs.
 
 ### WINDOWS
-We will put x2goclient.exe file within SubutaiTray package and make it run when user will finish to install SubutaiTray itself.
+We will put x2goclient.exe file within SubutaiTray package and make it run after SubutaiTray will finish to be installed successfully.
+
 
 ## Linux
 We will embed following postinstall commands to .deb package of SubutaiTray
@@ -26,5 +27,6 @@ From: https://wiki.x2go.org/doku.php/wiki:repositories:debian
 
 ## MACOS 
 Include .dmg packages of https://www.xquartz.org/ and http://code.x2go.org/releases/binary-macosx/x2goclient/
-to .pkg of SubutaiTray and make them run after 
+to .pkg of SubutaiTray and make them run after SubutaiTray will finish to be installed successfully.
+
 
