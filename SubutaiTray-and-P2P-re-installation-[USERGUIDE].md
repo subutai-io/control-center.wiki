@@ -14,4 +14,12 @@ This step needs to be done to remove old files of old P2P and SubutaiTray, so th
 
 ##### WINDOWS
 
-##### LINUX
+##### DEBIAN
+SubutaiTray
+Installation:
+ 
+ `sudo apt install /path/to/subutai-tray.deb`
+
+Delete:
+
+ `sudo apt remove subutai-tray`
