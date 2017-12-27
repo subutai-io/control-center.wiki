@@ -6,6 +6,9 @@
   * `LIBS += -lgcov`
   * `QMAKE_CXXFLAGS += --coverage`
   * `QMAKE_LFLAGS += --coverage`
+  *  QMAKE_CXXFLAGS += -g -fprofile-arcs -ftest-coverage -O0
+  *  QMAKE_LFLAGS += -g -fprofile-arcs -ftest-coverage  -O0
+    
 * Build and Run `Test` Project, not `SubutaiTray` Project
 * Go to build directory of `Test Project` and write the following:
   * lcov --no-external --directory . --directory ../tray/commons ../tray/libssh2 ../tray/hub ../tray/commons ../tray/vbox --capture --output-file app.info
