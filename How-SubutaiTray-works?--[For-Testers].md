@@ -11,10 +11,13 @@ Following commands are used to check status:
 1. To check if the environment is connected to `swarm`:
    * `p2p show` gives the list of swarms
    * if the list contains the environment, then it is connected to swarm
-2. To check status of Containers in Environment:
+2. To check the status of Containers in Environment:
    * `p2p show -hash some_hash -check resource_host_ip`
+#### SSHing into Container
+Tray uses sockets to connect to the container by Resource Host IP and Port. If it can connect, then it makes the button for SSHing active. Same with `EZ-Desktop`, if tray can connect to host via sockets, then it makes button active.
 
 ## Peers
-Every 1 minutes, tray uses SSDP to find Resource hosts in local network
-SSHing into Peer
-###
+Every 1 minutes, tray uses SSDP to find Resource hosts in a local network.
+#### SSHing into Peer
+And it uses libssh2 to check if provided credentials for a Peer are correct/
+
