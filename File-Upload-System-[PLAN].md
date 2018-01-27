@@ -5,7 +5,7 @@ Sometimes, a user needs to transfer some files to the container to use them late
 Temporary Idea:
 The user will have an area to drag and drop a file. Also, a button to select files from user's machine. 
 `Upload` button which will upload files and `Progress Bar` to track the progress of uploading files. And user needs to specify the path in the container (or select the directory from the `directory tree` of a container NOTE: I don't have a clear idea on how to get the file system of a container yet). 
-
+https://i.ytimg.com/vi/cxuZ7n8zmE0/maxresdefault.jpg
 First prototype: 
 ![](https://user-images.githubusercontent.com/22672448/35471297-8f34b832-0382-11e8-9594-61cacb9139f3.png)
 
