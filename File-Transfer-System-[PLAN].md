@@ -11,7 +11,7 @@ Sometimes, a user needs to transfer some files to the container to use them late
    * https://github.com/lvklabs/QSsh  
    * Pros: All is implemented
    * Cons: Hard to debug and support someone else code
-  * Use libssh2 to scp files. Examples:
+ * Use libssh2 to scp files. Examples:
    * https://www.libssh2.org/examples/scp_write.html
    * https://www.libssh2.org/examples/sftp_mkdir.html
    * Pros: Tray already has libssh2 [for updating `rh` and `rhm` in Peers]
