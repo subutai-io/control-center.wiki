@@ -22,4 +22,5 @@ The user will have an area to drag and drop a file. Also, a button to select fil
    * Cons: Seems, it is buggy and hard to implement 
  
 ### Questions that I have
+ * Do users need file download system? or only the upload is enough? 
  * 
