@@ -14,6 +14,6 @@ Here I will write ways how to do it.
 ### Pack them
  * Archive your `logs_directory_<date_of_failure>` directory
  * Rename the archived file to `LOGS_<DESCRIPTION_OF_FAILURE_IN_ONE_WORD>_<Your Name>` (DESCRIPTION_OF_FAILURE_IN_ONE_WORD can be, for example, `crash` `bug` `frozen` `annoying`)
- * Send via email with Subject `SUBUTAI TRAY LOGS` to `knarmamatov@optimal-dynamics.com` and `ematkaziev@optimal-dynamics.com`
+ * Send via email with Subject `SUBUTAI TRAY LOGS` to `tray_email`
  * Explain, briefly, the failure you are having in mail
 
