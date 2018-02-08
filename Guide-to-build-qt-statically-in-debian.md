@@ -4,19 +4,11 @@
 ## Getting the source code
 
 * First clone the top-level Qt 5 git repository:
-
-$ git clone https://code.qt.io/qt/qt5.git
-
-* Then check out the target branch
-
-$ cd qt5
-$ git checkout 5.10
+  * $ git clone https://code.qt.io/qt/qt5.git
 
 * Getting the submodule source code
-
-$ cd qt5
-$ perl init-repository
+  * $ cd qt5
+  * $ perl init-repository
 
 * Install qt libraries staticaly using script
-
-<a href=https://wiki.qt.io/Building_Qt_5_from_Git> reference </a>
+  * <a href=https://wiki.qt.io/Building_Qt_5_from_Git> reference </a>
