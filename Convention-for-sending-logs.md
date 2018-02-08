@@ -1,0 +1,19 @@
+In order to analyze failures in SubutaiTray, we need to collect `data` from users. As much data we get, as easier it would be to find reasons for some failures. So to make sure your `data` (logs) is not forgotten or lost, we should make a convention to store it somewhere in a good manner. 
+
+Here I will write ways how to do it.
+
+### Find your logs
+
+#### Default Path for logs
+ * Windows - ``
+ * Linux - `/home/<user>/.subutai/tray`
+ * MACOS - `/home/<user>/Applications/SubutaiTray/` 
+#### Find path in settings
+ * `Settings` -> `logs_directory`
+
+### Pack them
+ * Archive your `logs_directory_<date_of_failure>` directory
+ * Rename the archived file to `LOGS_<DESCRIPTION_OF_FAILURE_IN_ONE_WORD>_<Your Name>` (DESCRIPTION_OF_FAILURE_IN_ONE_WORD can be, for example, `crash` `bug` `frozen` `annoying`)
+ * Send via email with Subject `SUBUTAI TRAY LOGS` to `knarmamatov@optimal-dynamics.com` and `ematkaziev@optimal-dynamics.com`
+ * Explain, briefly, the failure you are having in mail
+
