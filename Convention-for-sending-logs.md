@@ -1,6 +1,6 @@
 In order to analyze failures in SubutaiTray, we need to collect `data` from users. As much data we get, as easier it would be to find reasons for some failures. So to make sure your `data` (logs) is not forgotten or lost, we should make a convention to store it somewhere in a good manner. 
 
-Here I will write ways how to do it.
+Here I will write ways how to send it.
 
 ### Find your logs
 
@@ -17,3 +17,4 @@ Here I will write ways how to do it.
  * Send via email with Subject `SUBUTAI TRAY LOGS` to `tray_email`
  * Explain, briefly, the failure you are having in mail
 
+I think email is the best way since we can filter logs easily and it never lost
