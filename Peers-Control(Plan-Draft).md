@@ -6,5 +6,6 @@
 * Stop
 * Refresh
 * Register
+* and other additional functions
 
 P.S. Write your ideas
