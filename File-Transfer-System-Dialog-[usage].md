@@ -17,7 +17,7 @@
   * Clear Files button
     * To clear selected or all (if none is selected) files from File Transfer Stack
   * User can also able to drag and drop from local (left side) to remote (right side) or vice versa. 
-  * User can also drag files and folders from his/her local files and drop it one `File Transfer Stack`
+  * User can also drag files and folders from his/her local files and drop it on `File Transfer Stack`
   
   
 
