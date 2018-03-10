@@ -1,1 +1,1 @@
-Welcome to subutai tray wiki!
+Welcome to Subutai Control Center wiki!
