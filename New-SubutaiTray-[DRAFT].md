@@ -7,7 +7,7 @@
 
 #### Design of Tray Menu
 
-1. Subutai Hub (Old: Launch->Hub website)
+1. Subutai Bazaar (Old: Launch->Bazaar website)
 2. Balance: 107.2 
 3. `Separator` 
 4. Peers
@@ -25,7 +25,7 @@
      * Resource Host \#n
      * Delete Peer
 5. Environments
-   * Create New Environment (maybe? link to Hub/Create Environment)
+   * Create New Environment (maybe? link to Bazaar/Create Environment)
    * List of Environments
      * `New Dialog For Each Environment` 
      * Environment Name

@@ -1,8 +1,8 @@
-## Hub
-Every 20 seconds, tray gets the information about current user via REST API from hub.subut.ai. 
+## Bazaar
+Every 20 seconds, tray gets the information about current user via REST API from bazaar.subutai.io. 
 Following REST endpoints are used by SubutaiTray:
-1. To get info about `Environments` - https://hub.subut.ai/rest/v1/tray/environments
-2. To get info about `Peers` - https://hub.subut.ai/rest/v1/tray/my-peers
+1. To get info about `Environments` - https://bazaar.subutai.io/rest/v1/tray/environments
+2. To get info about `Peers` - https://bazaar.subutai.io/rest/v1/tray/my-peers
 
 ## P2P
 Every 15 seconds, tray checks if environments of a user is connected to `swarm`, if it is connected, then it checks the status of each Peer. 
