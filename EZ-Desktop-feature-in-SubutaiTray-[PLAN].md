@@ -6,7 +6,7 @@ Four major changes are required to enable the SubutaiTray with this new feature:
 4. We need additional REST API's to be provided by the Bazaar - WHAT ARE THEY ? DEFINE THEM PLEASE
    * Whether a container is launchable via EZ-Desktop. 
    * The Bazaar already provides APIs for Container object, so we can embed one more bool parameter `(ex: is_desktop())` which will show if the current container has desktop with x2goserver. 
-5. When users select `Desktop` instead of `ssh`, (by clicking tray button or clicking button from hub and the console):
+5. When users select `Desktop` instead of `ssh`, (by clicking tray button or clicking button from bazaar and the console):
    * The SubutaiTray should execute the x2goclient with the proper parameters to establish a desktop session 
    * It is better to keep EZ-Desktop feature as simple as possible, so that user can enter container by clicking only one button. 
 
