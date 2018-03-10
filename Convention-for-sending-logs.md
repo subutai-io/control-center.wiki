@@ -16,5 +16,3 @@ Here I will write ways how to send it.
  * Rename the archived file to `LOGS_<DESCRIPTION_OF_FAILURE_IN_ONE_WORD>_<Your Name>` (DESCRIPTION_OF_FAILURE_IN_ONE_WORD can be, for example, `crash` `bug` `frozen` `annoying`)
  * Send via email with Subject `SUBUTAI Control Center LOGS` to `ematkaziev@optimal-dynamics.com`
  * Explain, briefly, the failure you are having in mail
-
-I think email is the best way since we can filter logs easily and it never lost
