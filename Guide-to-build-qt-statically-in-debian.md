@@ -4,7 +4,7 @@
 ## Getting the source code
 
 * First clone the top-level Qt 5 git repository:
-  * $ git clone https://code.qt.io/qt/qt5.git
+  * $ git clone https://github.com/qt/qt5
 
 * Getting the submodule source code
   * $ cd qt5
