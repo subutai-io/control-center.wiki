@@ -15,7 +15,7 @@
   * genhtml app.info
 * In this directory the `index.html` file will be created, go and look your coverage  
 * Add this to run arguments to automatically run and build with lcov `-txt > tlog &&  sudo chmod a+x /home/tilek/Desktop/tray/tests/AutoRunLcov.sh && /home/tilek/Desktop/tray/tests/AutoRunLcov.sh` 
-* Auto lcov running script - https://github.com/subutai-io/tray/blob/unittest/tests/AutoRunLcov.sh
+* Auto lcov running script - https://github.com/subutai-io/control-center/blob/master/tests/AutoRunLcov.sh
 * Check `run in terminal` checkbox
 ### Running test
 Configure Build by adding CONFIG += tests
