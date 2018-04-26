@@ -9,7 +9,7 @@
 ## Control Center
 * ```sudo rm -rf /Applications/SubutaiControlCenter.app```
 ## P2P
-* ```sudo rm -rf /Applications/Subutai\ P2P.app```
+* ```sudo rm -rf /Applications/SubutaiP2P.app```
 # Windows SOS
 ## Control Center
 * Delete from Control Panel
