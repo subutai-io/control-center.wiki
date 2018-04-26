@@ -9,9 +9,7 @@
 ## Control Center
 * ```sudo rm -rf /Applications/SubutaiControlCenter.app```
 ## P2P
-* ```launchctl unload /Library/LaunchDaemons/io.subutai.p2p.daemon.plist```
-* ```sudo rm -rf $(which p2p)```
-* ```sudo rm -rf /usr/local/share/subutai```
+* ```sudo rm -rf /Applications/Subutai\ P2P.app```
 # Windows SOS
 ## Control Center
 * Delete from Control Panel
