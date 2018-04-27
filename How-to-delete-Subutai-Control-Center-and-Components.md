@@ -18,8 +18,6 @@
 * Delete from Control Panel
 ## VirtualBox
 * stop all your VMs running in VirtuaBox
-```
-wget -O vb_uninstaller https://cdn.subutai.io:8338/kurjun/rest/raw/download?name=VirtualBox_Uninstall.tool;
-chmod +x vb_uninstaller;
-./vb_uninstaller;
-```
+```wget -O vb_uninstaller https://cdn.subutai.io:8338/kurjun/rest/raw/download?name=VirtualBox_Uninstall.tool```
+```chmod +x vb_uninstaller```
+```./vb_uninstaller```
