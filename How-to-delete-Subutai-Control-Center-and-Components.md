@@ -20,6 +20,7 @@ cd /path_to_script/
 chmod +x ./VirtualBox_Uninstall.tool
 # run script with sudo
 sudo ./VirtualBox_Uninstall.tool
+```
 # Windows SOS
 ## Control Center
 * Delete from Control Panel
