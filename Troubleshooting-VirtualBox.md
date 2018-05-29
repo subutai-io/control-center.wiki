@@ -53,3 +53,6 @@ sudo ./load_kernel_extensions_manual.sh
 ```bash
 sudo "/Library/Application Support/VirtualBox/LaunchDaemons/VirtualBoxStartup.sh" restart
 ```
+## Reference
+https://github.com/Homebrew/homebrew-cask/issues/39369
+https://developer.apple.com/library/content/technotes/tn2459/_index.html
