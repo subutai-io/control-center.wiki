@@ -16,7 +16,7 @@
 ```bash
 # path_to_script probably is ~/Downloads/
 cd /path_to_script/
-# load_kernel_extensions_manual is script name you downloaded
+# VirtualBox_Uninstall.tool is script name you downloaded
 chmod +x ./VirtualBox_Uninstall.tool
 # run script with sudo
 sudo ./VirtualBox_Uninstall.tool
