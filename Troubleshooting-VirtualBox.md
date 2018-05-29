@@ -34,6 +34,22 @@ Fatal error: VirtualBox
 ## Solution
 * Manual load VirtualBox kernel extensions and approve from them from "System Preferences -> Security & Privacy"
 1. Download [script to load kernel extensions manually](https://cdn.subutai.io:8338/kurjun/rest/raw/info?name=load_kernel_extensions_manual.sh)
-2. Open Terminal ```bash
-chmod +x /path_to_script/load_kernel_extensions_manual.sh
+2. Open Terminal and run following commands
+```bash
+# path_to_script probably is ~/Downloads/
+cd /path_to_script/
+# load_kernel_extensions_manual is script name you downloaded
+chmod +x ./load_kernel_extensions_manual.sh
+# run script with sudo
+sudo ./load_kernel_extensions_manual.sh
+```
+3. Then, check "System Preferences -> Security & Privacy" and approve
+![]( https://user-images.githubusercontent.com/1438457/31966122-81e98806-b8be-11e7-947e-388d5cf13095.png)
+4. Launch again script
+```bash
+sudo ./load_kernel_extensions_manual.sh
+```
+5. Restart VirtualBox
+```bash
+sudo "/Library/Application Support/VirtualBox/LaunchDaemons/VirtualBoxStartup.sh" restart
 ```
