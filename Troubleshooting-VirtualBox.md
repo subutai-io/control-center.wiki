@@ -1,4 +1,4 @@
-# VirtualBox can't load Kernex Extensions on MacOs
+# VirtualBox can't load Kernel Extensions on MacOs
 ## BACKGROUND
 * You are failing to create to Peer from Control Center
 * VirtualBox installation was unsuccessful
