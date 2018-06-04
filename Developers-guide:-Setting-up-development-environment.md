@@ -82,7 +82,7 @@ Check if PATH variable contains git directory:
 	3.5. Press `New` then, add `..\installedDirectory\Git\cmd` (default directory is `C:\Program Files\Git\cmd`) <br>
 	3.6. Press `OK` and close these windows. <br>
 
-### Clone Control Center repo
+### Clone Control Center repository
 
 1. Go to [profile settings](https://github.com/settings/profile) <br>
 2. Go to SSH and GPG keys <br>
