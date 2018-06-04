@@ -39,6 +39,7 @@ In Summary field, marks should be on these items: <br>
 	1.4. Universal Windows Platform tools <br>
 	1.5. Windows 10 SDK (10.0.17134.0) <br>
 	1.6. Graphics debugger and GPU profiler for DirectX <br>
+
 2. .NET desktop development <br>
 	2.1. .NET desktop development tools <br>
 	2.2. .NET Framework 4.6.1 development tools <br>
@@ -46,6 +47,7 @@ In Summary field, marks should be on these items: <br>
 	2.4. Blend for Visual Studio <br>
 	2.5. .NET profiling tools <br>
 	2.6. Just-In-Time debugger <br>
+
 3. Desktop development with C++ <br>
 	3.1. Visual C++ core desktop features <br>
 	3.2. Just-In-Time debugger <br>
@@ -61,16 +63,28 @@ In Summary field, marks should be on these items: <br>
 
 Get installer [here](https://gitforwindows.org/) <br>
 
+Check if PATH variable contains git directory:
+
+1. Open Command Prompt <br>
+2. run `echo %PATH%` command <br>
+3. check if PATH contains `..\Git\cmd` directory <br>
+	3.1. if it doesn't contain, press `Win+S` to open search <br>
+	3.2. type in `Edit the system environment variables`, press `Enter` <br>
+	3.3. press `Environment Variables...` <br>
+	3.4. in `System variables` panel double click on `Path` variable. <br>
+	3.5. Press `New` then, add `..\installedDirectory\Git\cmd` (default directory is `C:\Program Files\Git\cmd`) <br>
+	3.6. Press `OK` and close these windows. <br>
+
 ### Clone Control Center repo
 
 1. Go to [profile settings](https://github.com/settings/profile) <br>
 2. Go to SSH and GPG keys <br>
 3. Add New SSH key <br>
-	3.1. [About SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
+	3.1. [Adding SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
 4. Download <br>
 	4.1. Go to [CC github page](https://github.com/subutai-io/control-center) <br>
 	4.2. Press `Clone or download` <br>
 	4.3. Press `Use SSH` <br>
 	4.4. Copy the SSH address <br>
 	4.5. Open Command Prompt <br>
-	4.6. run this command: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
+	4.6. Run this command: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
