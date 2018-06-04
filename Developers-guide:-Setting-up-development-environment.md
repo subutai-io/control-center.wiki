@@ -2,7 +2,7 @@
 	1.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-qt) <br>
 	1.2. [Install Microsoft Visual Studio](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-microsoft-visual-studio) <br>
 	1.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-git) <br>
-	1.4. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#clone-control-center-repo) <br>
+	1.4. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#clone-control-center-repository) <br>
 
 
 ## Windows
