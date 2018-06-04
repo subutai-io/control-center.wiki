@@ -1,8 +1,15 @@
+1. Windows <br>
+	1.1. Install Qt <br>
+	1.2. Install Microsoft Visual Studio <br>
+	1.3. Install Git <br>
+	1.4. Clone Control Center repo <br>
+
+
 ## Windows
 
-### install QT
+### install Qt
 
-Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5):
+Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5).
 
 In `Select Component` step check these components: <br>
 In Qt: <br>
