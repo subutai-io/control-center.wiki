@@ -5,6 +5,7 @@
 2. [Linux (Ubuntu)](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#linux-ubuntu) <br>
 	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-1) <br>
 	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-1) <br>
+	2.3. [Install libssh](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-libssh) <br>
 3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) <br>
 
 ## Windows
@@ -125,6 +126,12 @@ If you face troubles, please read [this wiki](https://wiki.qt.io/Install_Qt_5_on
 	1.1. `sudo apt-get update` <br>
 	1.2. `sudo apt-get upgrade` <br>
 	1.3. `sudo apt-get install git` <br>
+
+### Install libssh
+
+1. just run these commands in terminal: <br>
+	1.1. `sudo apt-get install libssh2-1-dev` <br>
+	1.2. `sudo apt-get install libssh-dev` <br>
 
 ## Cloning Control Center repository
 
