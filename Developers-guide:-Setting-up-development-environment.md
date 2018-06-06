@@ -117,7 +117,7 @@ Also install these components: <br>
 	1.1. run this command in terminal: `sudo apt-get install mesa-common-dev` <br>
 	1.2. run this command in terminal: `sudo apt-get install libglu1-mesa-dev -y` <br>
 
-If you face troubles, please read [this instructions](https://wiki.qt.io/Install_Qt_5_on_Ubuntu). <br>
+If you face troubles, please read [this wiki](https://wiki.qt.io/Install_Qt_5_on_Ubuntu). <br>
 
 ### Install Git
 
