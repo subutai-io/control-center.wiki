@@ -2,11 +2,10 @@
 	1.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-qt) <br>
 	1.2. [Install Microsoft Visual Studio](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-microsoft-visual-studio) <br>
 	1.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-git) <br>
-	1.4. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#clone-control-center-repository) <br>
 2. [Linux (Ubuntu)](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#linux-ubuntu) <br>
 	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-1) <br>
 	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-1) <br>
-	2.3. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#clone-control-center-repository-1) <br>
+3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#clone-control-center-repository) <br>
 
 ## Windows
 
@@ -85,21 +84,6 @@ Check if PATH variable contains git directory:
 	3.5. Press `New` then, add `..\installedDirectory\Git\cmd` (default directory is `C:\Program Files\Git\cmd`) <br>
 	3.6. Press `OK` and close these windows. <br>
 
-### Clone Control Center repository
-
-1. Go to [profile settings](https://github.com/settings/profile) <br>
-2. Go to SSH and GPG keys <br>
-3. Add New SSH key <br>
-	3.1. [Adding SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
-4. Download <br>
-	4.1. Go to [CC github page](https://github.com/subutai-io/control-center) <br>
-	4.2. Press `Clone or download` <br>
-	4.3. Press `Use SSH` <br>
-	4.4. Copy the SSH address <br>
-	4.5. Run this command in Command Prompt: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
-
-
-
 ## Linux (Ubuntu)
 
 ### install Qt
@@ -142,7 +126,7 @@ If you face troubles, please read [this instructions](https://wiki.qt.io/Install
 	1.2. `sudo apt-get upgrade` <br>
 	1.3. `sudo apt-get install git` <br>
 
-### Clone Control Center repository
+## Cloning Control Center repository
 
 1. Go to [profile settings](https://github.com/settings/profile) <br>
 2. Go to SSH and GPG keys <br>
@@ -153,4 +137,4 @@ If you face troubles, please read [this instructions](https://wiki.qt.io/Install
 	4.2. Press `Clone or download` <br>
 	4.3. Press `Use SSH` <br>
 	4.4. Copy the SSH address <br>
-	4.5. Run this command in terminal: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
+	4.5. Run this command in terminal/cmd: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
