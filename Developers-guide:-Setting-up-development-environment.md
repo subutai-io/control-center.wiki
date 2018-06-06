@@ -3,7 +3,10 @@
 	1.2. [Install Microsoft Visual Studio](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-microsoft-visual-studio) <br>
 	1.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-git) <br>
 	1.4. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#clone-control-center-repository) <br>
-
+2. [Linux (Ubuntu)](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment/_edit#linux-ubuntu) <br>
+	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment/_edit#install-qt-1) <br>
+	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment/_edit#install-git-1) <br>
+	2.3. [Clone Control Center repo](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment/_edit#clone-control-center-repository-1) <br>
 
 ## Windows
 
@@ -93,5 +96,61 @@ Check if PATH variable contains git directory:
 	4.2. Press `Clone or download` <br>
 	4.3. Press `Use SSH` <br>
 	4.4. Copy the SSH address <br>
-	4.5. Open Command Prompt <br>
-	4.6. Run this command: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
+	4.5. Run this command in Command Prompt: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
+
+
+
+## Linux (Ubuntu)
+
+### install Qt
+
+Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5).
+
+If it is not installing (.run file), try this: 
+
+1. open terminal in directory of 'qt-unified-linux-x64-3.0.4-online.run' (versions may vary) file. <br>
+2. run this command: `chmod +x qt-unified-linux-x64-3.0.4-online.run`. <br>
+3. run installer by double-clicking on it. <br>
+
+In `Select Component` step check these components: <br>
+In Qt: <br>
+1. Qt 5.10.0 <br>
+	1.1. Desktop gcc 64-bit <br>
+	1.2. Sources <br>
+	1.3. Qt Charts <br>
+	1.4. Qt WebEngine <br>
+	1.5. Qt Network Authorization <br>
+	1.6. Qt Remote Objects (TP) <br>
+	1.7. Qt WebGL Streaming Plugin (TP) <br>
+	1.8. Qt Script (Deprecated) <br>
+2. Tools  <br>
+	2.1. Qt Installer Framework 3.0 <br>
+
+Also install these components: <br>
+1. generic font configuration library - runtime <br>
+	1.1. run this command in terminal: `sudo apt-get install libfontconfig1` <br>
+2. OpenGL libraries <br>
+	1.1. run this command in terminal: `sudo apt-get install mesa-common-dev` <br>
+	1.2. run this command in terminal: `sudo apt-get install libglu1-mesa-dev -y` <br>
+
+If you face troubles, please read [this instructions](https://wiki.qt.io/Install_Qt_5_on_Ubuntu). <br>
+
+### Install Git
+
+1. just run these commands in terminal: <br>
+	1.1. `sudo apt-get update` <br>
+	1.2. `sudo apt-get upgrade` <br>
+	1.3. `sudo apt-get install git` <br>
+
+### Clone Control Center repository
+
+1. Go to [profile settings](https://github.com/settings/profile) <br>
+2. Go to SSH and GPG keys <br>
+3. Add New SSH key <br>
+	3.1. [Adding SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
+4. Download <br>
+	4.1. Go to [CC github page](https://github.com/subutai-io/control-center) <br>
+	4.2. Press `Clone or download` <br>
+	4.3. Press `Use SSH` <br>
+	4.4. Copy the SSH address <br>
+	4.5. Run this command in terminal: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
