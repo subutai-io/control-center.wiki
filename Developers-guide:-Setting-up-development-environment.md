@@ -5,7 +5,7 @@
 2. [Linux (Ubuntu)](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#linux-ubuntu) <br>
 	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-1) <br>
 	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-1) <br>
-3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#clone-control-center-repository) <br>
+3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) <br>
 
 ## Windows
 
