@@ -94,7 +94,7 @@ Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTrackin
 If it is not installing (.run file), try this: 
 
 1. open terminal in directory of 'qt-unified-linux-x64-3.0.4-online.run' (versions may vary) file. <br>
-2. run this command: `chmod +x qt-unified-linux-x64-3.0.4-online.run`. <br>
+2. run this command: `chmod +x qt-unified-linux-x64-3.0.4-online.run` <br>
 3. run installer by double-clicking on it. <br>
 
 In `Select Component` step check these components: <br>
