@@ -2,6 +2,7 @@
 	1.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-qt) <br>
 	1.2. [Install Microsoft Visual Studio](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-microsoft-visual-studio) <br>
 	1.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide:-Setting-up-development-environment#install-git) <br>
+	1.4. [Required Libraries](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#required-libraries-)
 2. [Linux (Ubuntu)](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#linux-ubuntu) <br>
 	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-1) <br>
 	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-1) <br>
@@ -85,6 +86,10 @@ Check if PATH variable contains git directory:
 	3.5. Press `New` then, add `..\installedDirectory\Git\cmd` (default directory is `C:\Program Files\Git\cmd`) <br>
 	3.6. Press `OK` and close these windows. <br>
 
+### Required Libraries <br>
+
+After [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) step, there is one more thing to do - CC requires [these](https://www.dropbox.com/sh/tuhkw72ztrxhdgg/AAA36gUk5LyrQnvfEEPDwIeFa?dl=0) libraries. Extract these three libraries to `control-center\libssh2\lib\win32` directory. <br>
+
 ## Linux (Ubuntu)
 
 ### install Qt
@@ -94,7 +99,7 @@ Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTrackin
 If it is not installing (.run file), try this: 
 
 1. open terminal in directory of 'qt-unified-linux-x64-3.0.4-online.run' (versions may vary) file. <br>
-2. run this command: `chmod +x qt-unified-linux-x64-3.0.4-online.run` <br>
+2. run this command: `chmod +x qt-unified-linux-x64-3.0.4-online.run`. <br>
 3. run installer by double-clicking on it. <br>
 
 In `Select Component` step check these components: <br>
