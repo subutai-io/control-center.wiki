@@ -7,6 +7,9 @@
 	2.1. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-1) <br>
 	2.2. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-1) <br>
 	2.3. [Install libssh](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-libssh) <br>
+3. [MacOS](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#macos) <br>
+	3.1. [Install Xcode](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-xcode) <br>
+	3.2. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-2) <br>
 3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) <br>
 
 ## Windows
@@ -150,3 +153,29 @@ If you face troubles, please read [this wiki](https://wiki.qt.io/Install_Qt_5_on
 	4.3. Press `Use SSH` <br>
 	4.4. Copy the SSH address <br>
 	4.5. Run this command in terminal/cmd: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
+
+
+## MacOS
+
+### install Xcode
+
+You can install it from App Store. Simply open App Store, search for Xcode and install it. If you are facing compatibility problems (old version of Mac etc.), find older version of Xcode [here](https://developer.apple.com/download/more/). <br>
+
+### install Qt
+
+Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5). <br>
+
+In `Select Component` step check these components: <br>
+In Qt: <br>
+1. Qt 5.9.0 or higher version <br>
+	1.1. macOS <br>
+	1.2. Sources <br>
+	1.3. Qt Charts <br>
+	1.4. Qt WebEngine <br>
+	1.5. Qt Network Authorization <br>
+	1.6. Qt Remote Objects (TP) <br>
+	1.7. Qt WebGL Streaming Plugin (TP) <br>
+	1.8. Qt Script (Deprecated) <br>
+2. Tools  <br>
+	2.1. Qt Creator 4.6.1 <br>
+	2.2. Qt Installer Framework 3.0 <br>
