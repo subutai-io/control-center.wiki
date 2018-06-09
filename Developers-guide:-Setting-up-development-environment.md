@@ -10,6 +10,7 @@
 3. [MacOS](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#macos) <br>
 	3.1. [Install Xcode](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-xcode) <br>
 	3.2. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-2) <br>
+	3.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-2) <br>
 3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) <br>
 
 ## Windows
@@ -141,20 +142,6 @@ If you face troubles, please read [this wiki](https://wiki.qt.io/Install_Qt_5_on
 	1.1. `sudo apt-get install libssh2-1-dev` <br>
 	1.2. `sudo apt-get install libssh-dev` <br>
 
-## Cloning Control Center repository
-
-1. Go to [profile settings](https://github.com/settings/profile) <br>
-2. Go to SSH and GPG keys <br>
-3. Add New SSH key <br>
-	3.1. [Adding SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
-4. Download <br>
-	4.1. Go to [CC github page](https://github.com/subutai-io/control-center) <br>
-	4.2. Press `Clone or download` <br>
-	4.3. Press `Use SSH` <br>
-	4.4. Copy the SSH address <br>
-	4.5. Run this command in terminal/cmd: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
-
-
 ## MacOS
 
 ### install Xcode
@@ -179,3 +166,20 @@ In Qt: <br>
 2. Tools  <br>
 	2.1. Qt Creator 4.6.1 <br>
 	2.2. Qt Installer Framework 3.0 <br>
+
+### Install Git
+
+Get installer [here](https://sourceforge.net/projects/git-osx-installer/files/git-2.17.1-intel-universal-mavericks.dmg/download?use_mirror=autoselect)
+
+## Cloning Control Center repository
+
+1. Go to [profile settings](https://github.com/settings/profile) <br>
+2. Go to SSH and GPG keys <br>
+3. Add New SSH key <br>
+	3.1. [Adding SSH keys](https://help.github.com/articles/connecting-to-github-with-ssh/) <br>
+4. Download <br>
+	4.1. Go to [CC github page](https://github.com/subutai-io/control-center) <br>
+	4.2. Press `Clone or download` <br>
+	4.3. Press `Use SSH` <br>
+	4.4. Copy the SSH address <br>
+	4.5. Run this command in terminal/cmd: `git clone 'paste SSH address from step 4.4 here, without quotes'` <br>
