@@ -11,6 +11,7 @@
 	3.1. [Install Xcode](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-xcode) <br>
 	3.2. [Install Qt](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-qt-2) <br>
 	3.3. [Install Git](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-git-2) <br>
+	3.4. [Install libssh](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#install-libssh-1) <br>
 3. [Cloning Control Center repository](https://github.com/subutai-io/control-center/wiki/Developers-guide%3A-Setting-up-development-environment#cloning-control-center-repository) <br>
 
 ## Windows
@@ -170,6 +171,11 @@ In Qt: <br>
 ### Install Git
 
 Get installer [here](https://sourceforge.net/projects/git-osx-installer/files/git-2.17.1-intel-universal-mavericks.dmg/download?use_mirror=autoselect)
+
+### Install libssh
+
+1. just run this command in terminal: <br>
+	1.1. `brew install libssh2` <br>
 
 ## Cloning Control Center repository
 
