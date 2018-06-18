@@ -155,15 +155,14 @@ Get online installer [here](https://www.qt.io/download-qt-installer?hsCtaTrackin
 In `Select Component` step check these components: <br>
 In Qt: <br>
 1. Qt 5.9.0 or higher version <br>
-	1.1. All of the `clang` <br>
-	1.2. macOS <br>
-	1.3. Sources <br>
-	1.4. Qt Charts <br>
-	1.5. Qt WebEngine <br>
-	1.6. Qt Network Authorization <br>
-	1.7. Qt Remote Objects (TP) <br>
-	1.8. Qt WebGL Streaming Plugin (TP) <br>
-	1.9. Qt Script (Deprecated) <br>
+	1.1. macOS <br>
+	1.2. Sources <br>
+	1.3. Qt Charts <br>
+	1.4. Qt WebEngine <br>
+	1.5. Qt Network Authorization <br>
+	1.6. Qt Remote Objects (TP) <br>
+	1.7. Qt WebGL Streaming Plugin (TP) <br>
+	1.8. Qt Script (Deprecated) <br>
 2. Tools  <br>
 	2.1. Qt Creator 4.6.1 <br>
 	2.2. Qt Installer Framework 3.0 <br>
