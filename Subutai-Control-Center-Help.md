@@ -7,7 +7,7 @@
 	* [Settings](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#settings)
 	* [SSH-keys management](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#ssh-key-manager)
 	* [Notifications](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#notifications-history)
-	* [Components](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#component-versions)
+	* [Components](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#components)
 
 ## What is the Subutai Control Center?
 
