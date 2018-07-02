@@ -1,13 +1,13 @@
 * Contents
-	* [What is the Subutai Control Center](https://github.com/subutai-io/control-center/wiki/_new#what-is-the-subutai-control-center)
-	* [Login dialog window](https://github.com/subutai-io/control-center/wiki/_new#login-dialog-window)
-	* [Control Center menu](https://github.com/subutai-io/control-center/wiki/_new#control-center-menu)
-	* [Environments](https://github.com/subutai-io/control-center/wiki/_new#environments)
-	* [Peers](https://github.com/subutai-io/control-center/wiki/_new#peers)
-	* [Settings](https://github.com/subutai-io/control-center/wiki/_new#settings)
-	* [SSH-keys management](https://github.com/subutai-io/control-center/wiki/_new#ssh-key-manager)
-	* [Notifications](https://github.com/subutai-io/control-center/wiki/_new#notifications-history)
-	* [Component Versions](https://github.com/subutai-io/control-center/wiki/_new#component-versions)
+	* [What is the Subutai Control Center](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#what-is-the-subutai-control-center)
+	* [Login dialog window](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#login-dialog-window)
+	* [Control Center menu](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#control-center-menu)
+	* [Environments](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#environments)
+	* [Peers](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#peers)
+	* [Settings](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#settings)
+	* [SSH-keys management](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#ssh-key-manager)
+	* [Notifications](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#notifications-history)
+	* [Component Versions](https://github.com/subutai-io/control-center/wiki/Subutai-Control-Center-Help#component-versions)
 
 ## What is the Subutai Control Center?
 
