@@ -116,7 +116,7 @@ Settings menu is for managing system settings of Control Center. Here you can ma
 ![](https://i.imgur.com/hVF8qPv.png)
 
 * RH<br>
-	* Default RH - <br>
+	* Default RH - Default Resource Host.<br>
 	* Available RHs - Here you can see available Resource Hosts or search for them on you local network.<br>
 	* RH port - Default port of Resource Host address.<br>
 	* RH user/password - Default Resource Host user preferences.<br>
