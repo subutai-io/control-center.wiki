@@ -18,7 +18,7 @@
 
 ### Install Microsoft Visual Studio
 
-Get online installer [here](https://my.visualstudio.com/Downloads?PId=2226)
+Get online installer [here](https://visualstudio.microsoft.com/ru/vs/features/cplusplus/)
 
 When installing, in Worklads tab, check marks: <br>
 1. Windows <br>
