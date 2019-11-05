@@ -6,4 +6,8 @@ I'm trying to compile, and debug on Windows. Unfortunately there's a lot of movi
 | 5.9.8          |          |               |          |      |           |
 | 5.9.8          |          |               |          |      |           |
 | 5.9.8          |          |               |          |      |           |
+| 5.12.5         |          |               |          |      |           |
+| 5.12.5         |          |               |          |      |           |
+| 5.12.5         |          |               |          |      |           |
+| 5.12.5         |          |               |          |      |           |
 
